@@ -12,4 +12,7 @@
    ```bash
    docker-compose up -d
 
-   <img width="1846" height="816" alt="Screenshot 2026-12-04 105517" src="https://github.com/user-attachments/assets/5186698a-0068-41cf-9a8e-d3255c873514" />
+
+
+
+<img width="1846" height="816" alt="Screenshot 2026-12-04 105517" src="https://github.com/user-attachments/assets/5186698a-0068-41cf-9a8e-d3255c873514" />
